@@ -1,57 +1,60 @@
 # Arduvaz Admin CP
 
-[Arduvaz](https://github.com/mybbtr/arduvaz) temasının MyBB 1.8 Admin CP stili: aynı sakin arduvaz
-görünümü, yönetim paneli için. Paneli telefon ve tablette de kullanılır hale getirir.
+**English** · [Türkçe](README_TR.md)
 
-Forum temasından bağımsızdır; Arduvaz teması kurulu olmadan da kullanılabilir.
+The MyBB 1.8 Admin CP style of the [Arduvaz](https://github.com/mybbtr/arduvaz) theme: the same calm
+slate look, for the admin panel. It also makes the panel usable on phones and tablets.
 
-## Ekran görüntüleri
+It works on its own: you do not need the Arduvaz forum theme to use it.
 
-| Ana sayfa | Ayarlar |
+## Screenshots
+
+| Dashboard | Settings |
 |---|---|
-| ![Admin ana sayfa](screenshots/admin-dashboard.png) | ![Admin ayarlar](screenshots/admin-settings.png) |
+| ![Admin dashboard](screenshots/admin-dashboard.png) | ![Admin settings](screenshots/admin-settings.png) |
 
-| Forum yönetimi | Giriş |
+| Forum management | Login |
 |---|---|
-| ![Forum yönetimi](screenshots/admin-forums.png) | ![Admin giriş](screenshots/admin-login.png) |
+| ![Forum management](screenshots/admin-forums.png) | ![Admin login](screenshots/admin-login.png) |
 
-| Mobil |
+| Mobile |
 |---|
-| <img src="screenshots/admin-mobile.png" alt="Admin CP mobil" width="320"> |
+| <img src="screenshots/admin-mobile.png" alt="Admin CP on mobile" width="320"> |
 
-## Özellikler
+## Features
 
-- Yalnız CSS: MyBB'nin Admin CP HTML'i ve çekirdek dosyaları değişmez; eklentilerin ACP sayfaları da aynı görünümü alır
-- Mobil uyum: menü, tablolar, formlar, sekmeler ve ana sayfa küçük ekranda yeniden dizilir
-- Tablolar, formlar, sekmeler, açılır menüler, bildirimler, modallar, select2, CodeMirror düzenleyici, şablon farkları, sürükle-bırak listeler ve giriş / 2FA / kilit ekranları
+- CSS only: MyBB's Admin CP HTML and core files are not changed, and plugins' Admin CP pages get the same look
+- Mobile friendly: the menu, tables, forms, tabs and the dashboard rearrange themselves on small screens
+- Tables, forms, tabs, popup menus, messages, modals, select2, the CodeMirror editor, template diffs, drag-and-drop lists and the login / 2FA / lockout screens
 
-## Kurulum
+## Installation
 
-Gereksinim: MyBB 1.8 (1.8.41 ile test edildi).
+Requirement: MyBB 1.8 (tested on 1.8.41).
 
-1. `admin/styles/arduvaz/` klasörünü forumunuzda aynı yola yükleyin. `admin` klasörünün adını
-   değiştirdiyseniz `<admin klasörünüz>/styles/arduvaz/` olarak yükleyin.
-2. Kendi paneliniz için: **Home → Preferences & Personal Notes** sayfasındaki
-   *Admin Control Panel Theme* alanından `arduvaz` seçin.
-3. Tüm yöneticiler ve giriş ekranı için: **Configuration → Settings → Control Panel Preferences (Global)**
-   altındaki *Control Panel Style* ayarını `arduvaz` yapın. Giriş ekranı oturum açılmadan
-   gösterildiği için bu genel ayarı kullanır.
+1. Upload the `admin/styles/arduvaz/` folder to the same path on your forum. If you have renamed
+   your `admin` folder, upload it as `<your admin folder>/styles/arduvaz/`.
+2. For your own account: on **Home → Preferences & Personal Notes**, choose `arduvaz` in
+   *Admin Control Panel Theme*.
+3. For all admins and the login screen: set *Control Panel Style* under
+   **Configuration → Settings → Control Panel Preferences (Global)** to `arduvaz`. The login screen
+   uses this global setting, because nobody is logged in yet.
 
-Geri dönmek için aynı yerlerden `default` seçin.
+To go back, choose `default` in the same places.
 
-`style.php` yalnızca mobil uyum için sayfalara `viewport` meta etiketini ekler; çıktıda başka
-hiçbir değişiklik yapmaz. *Inter* yazı tipi Google Fonts'tan yüklenir (`main.css` başındaki
-`@import`); sistem yazı tipi için o satırı silin.
+`style.php` only adds the `viewport` meta tag to the pages for mobile support; it makes no other
+change to the output. The *Inter* font is loaded from Google Fonts (the `@import` at the top of
+`main.css`); delete that line to use the system font instead.
 
-## Geliştirme
+## Development
 
-`deploy.sh`, stili yerel MyBB kopyasına (`admin/styles/arduvaz/`) kopyalar. Yerel kopya yolu
-`MYBB_SRC` değişkeniyle değiştirilebilir. Geliştirme notları [NOTES.md](NOTES.md) dosyasındadır.
+`deploy.sh` copies the style into the local MyBB checkout (`admin/styles/arduvaz/`). The path of
+the local checkout can be changed with the `MYBB_SRC` variable. Development notes are in
+[NOTES.md](NOTES.md) (in Turkish).
 
-## Lisans
+## License
 
-Ücretsiz kullanılabilir, kendi forumunuz için değiştirilebilir; kredi bağlantısı gerekmez,
-dosyalardaki telif notları kalmalıdır. Yeniden dağıtılamaz. MyBB'den gelen görseller ve kodlar
-LGPL-3.0 altındadır. Ayrıntılar: [LICENSE.md](LICENSE.md).
+Free to use and free to change for your own forum; no credit link is required, but the copyright
+notices in the files must stay. It may not be redistributed. Images and code that come from MyBB
+are under the LGPL-3.0. Full terms: [LICENSE.md](LICENSE.md).
 
 © 2026 [MyBB.tr](https://mybb.tr)
